@@ -1,17 +1,78 @@
-<h1 align="center">Hi 👋, I'm Pranjal Tamta</h1>
-<h3 align="center">A passionate Software Developer from India</h3>
+# 👋 Hi, I'm Pranjal Tamta  
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pranjaltamta&label=Profile%20views&color=0e75b6&style=flat" alt="pranjaltamta" /> </p>
+🎓 Final-year B.Tech student at **IIT Ropar** | 💻 Software Developer | 🚀 Problem Solver  
 
-- 👨‍💻 All of my projects are available at [https://portfolio-website-three-mocha-77.vercel.app/](https://portfolio-website-three-mocha-77.vercel.app/)
+---
 
-- 📫 How to reach me **pranjaltamta288@gmail.com**
+## 🚀 About Me  
+I am a passionate software developer who enjoys solving challenging problems and building impactful projects.  
+I am seeking opportunities where I can contribute effectively, learn continuously, and grow as a full-stack engineer.  
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/pranjal-tamta-872809259/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/pranjal-tamta-872809259/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/u/pranjal4580/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="u/pranjal4580/" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 💼 Experience  
+**Software Developer Intern — Cirtru Classified Pvt. Ltd.**  
+*May 2024 – July 2024 | Mumbai*  
+- Contributed to a **full-stack web application** using the **MEAN stack** (MongoDB, Express.js, Angular, Node.js).  
+- Improved the chat application’s UI for better design and user experience.  
+- Optimized URL redirection and fixed platform bugs to enhance system stability and performance.  
+
+---
+
+## 🛠 Projects  
+
+### 🍴 [Restaurant Food Ordering API](https://github.com/PranjalTamta/Restaurant-Food-Ordering-API-)  
+**Node.js, Express.js, MongoDB, JWT**  
+- Built a scalable backend with modular MVC architecture.  
+- Implemented **authentication & authorization** with JWT.  
+- Designed CRUD operations for restaurants, categories, food items, and orders.  
+
+### 📰 [Real-Time News Dashboard](https://github.com/PranjalTamta/-Real-Time-News-)  
+**React.js, React Hooks, API Integration**  
+- Integrated **News API** with category-based filters.  
+- Built a responsive and dynamic UI with smooth navigation.  
+
+### 🎤 [Voice-Controlled Browser Assistant](https://github.com/PranjalTamta/voice-assistant) | [Live Demo](https://voice-assistant-4uot.vercel.app/)  
+**React.js, Speech Recognition API**  
+- Hands-free web browsing using **voice commands**.  
+- User-friendly interface supporting multiple commands.  
+
+### 🌐 [Portfolio Website with AI Chat](https://github.com/PranjalTamta/Portfolio-Website) | [Live Demo](https://portfolio-website-three-mocha-77.vercel.app/)  
+**React.js, Bootstrap, GROQ AI API**  
+- Responsive portfolio with **modern UI & animations**.  
+- Integrated an **AI-powered assistant** that answers questions about my resume and experience.  
+
+---
+
+## 🛠 Tech Stack  
+- **Languages:** C, C++, Python, JavaScript  
+- **Frameworks & Libraries:** React.js, Angular, Node.js, Next.js, Redux, Bootstrap  
+- **Databases:** MongoDB, MySQL, SQL  
+- **Tools:** Git, Postman, jQuery  
+
+---
+
+## 🎓 Coursework  
+- Data Structures & Algorithms  
+- Probability & Statistics  
+- Linear Algebra, Calculus, Differential Equations  
+- Financial Risk Management, Managerial Science  
+
+---
+
+## 🏆 Achievements  
+- Solved **300+ coding problems** across LeetCode & CodeChef.  
+- 🥇 First Prize — *Skyscraper* event at ADVITYA Tech Fest, IIT Ropar (2024).  
+- Completed **DSA Graphs Programming Camp** (BFS, DFS, graph-based problems).  
+
+---
+
+## 📫 Connect with Me  
+- 📧 Email1: [pranjaltamta288@gmail.com](mailto:pranjaltamta288@gmail.com) 
+- 📧 Email2: [2022ceb1020@iitrpr.ac.in](mailto:2022ceb1020@iitrpr.ac.in)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/pranjal-tamta-872809259/)  
+- 🌐 [Portfolio Website](https://portfolio-website-three-mocha-77.vercel.app/)  
+- 🖥 [GitHub](https://github.com/PranjalTamta)  
+
+---
+⭐️ *“Keep building, keep learning, keep solving problems.”*  
